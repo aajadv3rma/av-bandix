@@ -1,0 +1,41 @@
+AV Bandix — Third-Party Notices and Attribution
+=================================================
+
+AV Bandix (com.avtech.avbandix) is distributed under the GNU General Public
+License v3.0 (GPL-3.0). See the LICENSE file in the repository root (and
+app/src/main/assets/LICENSE.txt) for the full license text.
+
+1. Upstream Code Incorporated from qcom-band-menu
+-------------------------------------------------
+Project:  Fronsipswu/qcom-band-menu
+URL:      https://github.com/Fronsipswu/qcom-band-menu
+License:  GNU General Public License v3.0 (GPL-3.0)
+
+Incorporated components:
+- daemon/qcom-bandlockd.c (v5.0.1, unmodified)
+- app/src/main/assets/daemon-source.c (identical copy of daemon/qcom-bandlockd.c)
+- app/src/main/assets/avbandix-daemon (statically linked ARM64 binary built from daemon/qcom-bandlockd.c)
+- app/src/main/java/com/avtech/avbandix/data/qmi/Qmi.kt
+- app/src/main/java/com/avtech/avbandix/data/qmi/NasEnums.kt
+- app/src/main/java/com/avtech/avbandix/data/qmi/NasDecode.kt
+- app/src/main/java/com/avtech/avbandix/data/qmi/UimCardStatus.kt
+  (ported with only the Kotlin package name changed to com.avtech.avbandix.data.qmi)
+
+Additional upstream acknowledgements:
+- h3nnes
+- The libqmi project (https://gitlab.freedesktop.org/mobile-broadband/libqmi)
+
+2. Open-Source Build Dependencies
+---------------------------------
+- AndroidX / Jetpack Compose / Activity / Lifecycle / Navigation / Core / DataStore
+  License: Apache License 2.0
+- Kotlin Standard Library & kotlinx-serialization-json
+  License: Apache License 2.0
+- JUnit 4 (unit testing only)
+  License: Eclipse Public License 1.0
+
+3. Corresponding Source Offer (GPL-3.0)
+---------------------------------------
+The complete Corresponding Source for AV Bandix (including the Kotlin app,
+Gradle build configuration, daemon C source, and build scripts) is published
+alongside every distributed APK in this repository.

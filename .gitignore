@@ -1,0 +1,46 @@
+# Android & Gradle build outputs
+*.apk
+*.ap_
+*.aab
+*.dex
+*.class
+bin/
+gen/
+out/
+release/
+build/
+app/build/
+.gradle/
+.kotlin/
+
+# Local configuration & secrets (NEVER commit)
+local.properties
+*.jks
+*.keystore
+signing.properties
+key.properties
+.env
+.env.*
+*.pem
+*.key
+helper.token
+helper.log
+
+# IDE files
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Logs, dumps, and profiler captures
+*.log
+*.hprof
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Host test artifacts
+daemon/test/fakedaemon*
